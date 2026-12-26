@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "your-unique-cli-name"
+name = "my_cli"
 version = "0.1.0"
 description = "A simple Python CLI tool"
 readme = "README.md"

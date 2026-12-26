@@ -7,7 +7,6 @@ on:
 jobs:
   build-and-publish:
     runs-on: ubuntu-latest
-    environment: pypi # Must match the environment name set on PyPI
     permissions:
       id-token: write # Required for PyPI Trusted Publishing
 

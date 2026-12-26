@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "your-unique-cli-name"
+version = "0.1.0"
+description = "A simple Python CLI tool"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.scripts]
+my-cli = "my_cli.cli:main"
